@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Angular
+frontend/dist/
+frontend/.angular/
+frontend/coverage/
+
+# Java
+backend/target/
+*.class
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# Environment
+.env
+*.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,33 @@
+<app-task-form (taskCreated)="loadTasks()"></app-task-form>
+<hr />
+
+<div class="task-list">
+  <h2>Liste des tâches</h2>
+
+  <div *ngIf="tasks.length === 0">
+    <p>Aucune tâche pour le moment.</p>
+  </div>
+
+  <table *ngIf="tasks.length > 0">
+    <thead>
+      <tr>
+        <th>Titre</th>
+        <th>Description</th>
+        <th>Statut</th>
+        <th>Date limite</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let task of tasks">
+        <td>{{ task.title }}</td>
+        <td>{{ task.description }}</td>
+        <td>{{ task.status }}</td>
+        <td>{{ task.dueDate }}</td>
+        <td>
+          <button (click)="deleteTask(task.id!)">Supprimer</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>

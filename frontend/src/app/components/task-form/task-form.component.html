@@ -1,0 +1,31 @@
+<div class="task-form">
+  <h2>Nouvelle tâche</h2>
+
+  <form (ngSubmit)="onSubmit()">
+    <div>
+      <label>Titre *</label>
+      <input type="text" [(ngModel)]="newTask.title" name="title" required />
+    </div>
+
+    <div>
+      <label>Description</label>
+      <textarea [(ngModel)]="newTask.description" name="description"></textarea>
+    </div>
+
+    <div>
+      <label>Statut</label>
+      <select [(ngModel)]="newTask.status" name="status">
+        <option *ngFor="let status of taskStatuses" [value]="status">
+          {{ status }}
+        </option>
+      </select>
+    </div>
+
+    <div>
+      <label>Date limite</label>
+      <input type="date" [(ngModel)]="newTask.dueDate" name="dueDate" />
+    </div>
+
+    <button type="submit">Ajouter la tâche</button>
+  </form>
+</div>

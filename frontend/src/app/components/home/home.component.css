@@ -1,0 +1,14 @@
+.home {
+  padding: 24px;
+  border: 1px solid #d9dee6;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+h2 {
+  margin: 0 0 8px;
+}
+
+p {
+  margin: 0;
+}
